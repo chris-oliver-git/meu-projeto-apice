@@ -47,15 +47,15 @@ export function HomePromoModal() {
           Consultas na Policlínica Ápice Saúde
         </DialogTitle>
         <DialogDescription id="home-promo-description" className="sr-only">
-          Consulta por noventa reais, com pagamento em dinheiro ou Pix.
+          Consulta por cem reais, com pagamento em dinheiro.
         </DialogDescription>
 
         <div className="relative flex min-h-0 items-center justify-center overflow-hidden rounded-[20px] bg-slate-50">
           <Image
-            src="/apice/banner-consulta-90.jpeg"
-            alt="Policlínica Ápice Saúde: consulta por R$ 90,00, com pagamento em dinheiro ou Pix, nas unidades de São João de Meriti e Duque de Caxias"
-            width={1080}
-            height={1350}
+            src="/apice/banner-consulta-100.jpeg"
+            alt="Policlínica Ápice Saúde: consulta por R$ 100,00, com pagamento em dinheiro, nas unidades de São João de Meriti e Duque de Caxias"
+            width={1280}
+            height={1600}
             priority
             sizes="(max-width: 639px) calc(100vw - 64px), 388px"
             className="h-auto max-h-[calc(100dvh-132px)] w-auto max-w-full object-contain"
